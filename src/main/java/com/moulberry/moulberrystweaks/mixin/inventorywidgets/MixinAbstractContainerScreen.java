@@ -7,6 +7,7 @@ import com.moulberry.moulberrystweaks.widget.FloatingTextWidget;
 import com.moulberry.moulberrystweaks.widget.PacketViewerWidget;
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.screens.inventory.AbstractContainerScreen;
+import net.minecraft.client.gui.screens.inventory.InventoryScreen;
 import net.minecraft.world.inventory.Slot;
 import org.jetbrains.annotations.Nullable;
 import org.spongepowered.asm.mixin.Mixin;
@@ -116,5 +117,4 @@ public class MixinAbstractContainerScreen {
             widget.render(guiGraphics, mouseX, mouseY);
         }
     }
-
 }
